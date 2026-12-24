@@ -1,8 +1,8 @@
 # HelloBible, spiritual impact dashboard
 
-> What HelloBible changes in its users' spiritual lives: 64,569 people active in 30 days, 278,452 downloads, 99.6% positive ratings on guided journeys, 435 testimonies of spiritual help or growth. Data as of Thursday 24 December 2026, 2:47 pm Paris time. Updated three times a day.
+> What HelloBible changes in its users' spiritual lives: 64,569 people active in 30 days, 278,452 downloads, 99.6% positive ratings on guided journeys, 585 testimonies of spiritual help or growth. Data as of Thursday 24 December 2026, 2:47 pm Paris time. Updated three times a day.
 
-Public page: https://impact.hellobible.ai/ (French: https://impact.hellobible.ai/?lang=fr, English: https://impact.hellobible.ai/?lang=en)
+Public page: https://impact.hellobible.ai/ (English: https://impact.hellobible.ai/en/, French: https://impact.hellobible.ai/fr/, Dutch: https://impact.hellobible.ai/nl/, German: https://impact.hellobible.ai/de/, Portuguese: https://impact.hellobible.ai/pt/, Spanish: https://impact.hellobible.ai/es/)
 App: [HelloBible website](https://www.hellobible.ai), [App Store](https://apps.apple.com/app/id6502768944), [Google Play](https://play.google.com/store/apps/details?id=com.hellobible.app)
 
 ## Questions and answers (English)
