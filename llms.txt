@@ -1,6 +1,6 @@
 # HelloBible, spiritual impact dashboard
 
-> What HelloBible changes in its users' spiritual lives: 64,569 people active in 30 days, 278,452 downloads, 99.6% positive ratings on guided journeys, 589 testimonies of spiritual help or growth. Data as of Thursday 24 December 2026, 6:25 pm Paris time. Updated three times a day.
+> What HelloBible changes in its users' spiritual lives: 64,569 people active in 30 days, 278,452 downloads, 99.6% positive ratings on guided journeys, 589 testimonies of spiritual help or growth. Data as of Thursday 24 December 2026, 6:52 pm Paris time. Updated three times a day.
 
 Public page: https://impact.hellobible.ai/ (English: https://impact.hellobible.ai/en/, French: https://impact.hellobible.ai/fr/, Dutch: https://impact.hellobible.ai/nl/, German: https://impact.hellobible.ai/de/, Portuguese: https://impact.hellobible.ai/pt/, Spanish: https://impact.hellobible.ai/es/)
 App: [HelloBible website](https://www.hellobible.ai), [App Store](https://apps.apple.com/app/id6502768944), [Google Play](https://play.google.com/store/apps/details?id=com.hellobible.app)
@@ -14,7 +14,7 @@ HelloBible is a Christian app for iPhone and Android that helps people read the 
 Over the 30 days to 23 December 2026, 64,569 people used HelloBible, 19,018 of them four times a week or more (source: Google Analytics and the HelloBible team dashboard). The app has been downloaded 278,452 times since launch (reading of 21 December 2026) and 8.3 million conversations have taken place in it since launch.
 
 ### What do HelloBible users say?
-As of 24 December 2026, users have left 10,654 written comments: 7,127 at the end of a guided journey since 30 November 2026 and 3,527 after a Chat conversation since May 2025. 589 report spiritual help or growth (prayer, Bible reading, relationship with God) and 2,460 report well-being felt (peace, comfort, encouragement). 99.6% of ratings left on guided journeys are positive (38,495 thumbs up, 149 down). Over the last 30 days, 82.4% of reviews of Chat conversations are positive.
+As of 24 December 2026, users have left 10,655 written comments: 7,128 at the end of a guided journey since 30 November 2026 and 3,527 after a Chat conversation since May 2025. 589 report spiritual help or growth (prayer, Bible reading, relationship with God) and 2,460 report well-being felt (peace, comfort, encouragement). 99.6% of ratings left on guided journeys are positive (38,501 thumbs up, 149 down). Over the last 30 days, 82.4% of reviews of Chat conversations are positive.
 
 ### What is HelloBible's rating on the app stores?
 HelloBible is rated 4.8 out of 5 on average, from 16,603 ratings on the App Store and Google Play (reading of December 2026).
@@ -27,7 +27,7 @@ Impact is measured from what users write themselves in the app. Every comment, i
 
 ## Questions et réponses (français)
 
-Données au jeudi 24 décembre 2026 à 18 h 25, heure de Paris.
+Données au jeudi 24 décembre 2026 à 18 h 52, heure de Paris.
 
 ### Qu'est-ce que HelloBible ?
 HelloBible est une application chrétienne pour iPhone et Android qui aide à lire la Bible et à prier chaque jour. Elle propose des parcours guidés (verset du jour, prière, lectures du jour, Lectio Divina, calendrier de l'Avent) et un Chat, appuyé sur l'intelligence artificielle, où l'on pose librement ses questions sur la Bible.
@@ -36,7 +36,7 @@ HelloBible est une application chrétienne pour iPhone et Android qui aide à li
 Sur les 30 jours arrêtés au 23 décembre 2026, 64 569 personnes ont utilisé HelloBible, dont 19 018 quatre fois par semaine ou plus (source : Google Analytics et tableau de bord de l'équipe HelloBible). L'application a été téléchargée 278 452 fois depuis son lancement (relevé du 21 décembre 2026) et 8,3 millions de conversations y ont eu lieu depuis le lancement.
 
 ### Que disent les utilisateurs de HelloBible ?
-Au 24 décembre 2026, les utilisateurs ont laissé 10 654 commentaires écrits : 7 127 à la fin d'un parcours guidé depuis le 30 novembre 2026 et 3 527 après une conversation dans le Chat depuis mai 2025. 589 disent une aide ou un progrès spirituel (prière, lecture de la Bible, relation à Dieu) et 2 460 un bien-être ressenti (paix, réconfort, encouragement). 99,6 % des avis laissés sur les parcours guidés sont positifs (38 495 pouces levés, 149 baissés). Sur les 30 derniers jours, 82,4 % des avis sur les conversations dans le Chat sont positifs.
+Au 24 décembre 2026, les utilisateurs ont laissé 10 655 commentaires écrits : 7 128 à la fin d'un parcours guidé depuis le 30 novembre 2026 et 3 527 après une conversation dans le Chat depuis mai 2025. 589 disent une aide ou un progrès spirituel (prière, lecture de la Bible, relation à Dieu) et 2 460 un bien-être ressenti (paix, réconfort, encouragement). 99,6 % des avis laissés sur les parcours guidés sont positifs (38 501 pouces levés, 149 baissés). Sur les 30 derniers jours, 82,4 % des avis sur les conversations dans le Chat sont positifs.
 
 ### Quelle est la note de HelloBible sur les stores ?
 HelloBible est noté 4,8 sur 5 en moyenne, sur 16 603 notes laissées sur l'App Store et Google Play (relevé de décembre 2026).
