@@ -1,6 +1,6 @@
 # HelloBible, spiritual impact dashboard
 
-> What HelloBible changes in its users' spiritual lives: 64,878 people active in 30 days, 278,452 downloads, 99.6% positive ratings on guided journeys, 661 testimonies of spiritual help or growth. Data as of Saturday 26 December 2026, 1:28 pm Paris time. Updated three times a day.
+> What HelloBible changes in its users' spiritual lives: 64,878 people active in 30 days, 278,452 downloads, 99.6% positive ratings on guided journeys, 661 testimonies of spiritual help or growth. Data as of Saturday 26 December 2026, 12:27 pm Paris time. Updated three times a day.
 
 Public page: https://impact.hellobible.ai/ (English: https://impact.hellobible.ai/en/, French: https://impact.hellobible.ai/fr/, Dutch: https://impact.hellobible.ai/nl/, German: https://impact.hellobible.ai/de/, Portuguese: https://impact.hellobible.ai/pt/, Spanish: https://impact.hellobible.ai/es/)
 App: [HelloBible website](https://www.hellobible.ai), [App Store](https://apps.apple.com/app/id6502768944), [Google Play](https://play.google.com/store/apps/details?id=com.hellobible.app)
@@ -27,7 +27,7 @@ Impact is measured from what users write themselves in the app. Every comment, i
 
 ## Questions et réponses (français)
 
-Données au samedi 26 décembre 2026 à 13 h 28, heure de Paris.
+Données au samedi 26 décembre 2026 à 12 h 27, heure de Paris.
 
 ### Qu'est-ce que HelloBible ?
 HelloBible est une application chrétienne pour iPhone et Android qui aide à lire la Bible et à prier chaque jour. Elle propose des parcours guidés (verset du jour, prière, lectures du jour, Lectio Divina, calendrier de l'Avent) et un Chat, appuyé sur l'intelligence artificielle, où l'on pose librement ses questions sur la Bible.
