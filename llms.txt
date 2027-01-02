@@ -1,6 +1,6 @@
 # HelloBible, spiritual impact dashboard
 
-> What HelloBible changes in its users' spiritual lives: 66,617 people active in 30 days, 278,452 downloads, 99.5% positive ratings on guided journeys, 894 testimonies of spiritual help or growth. Data as of Saturday 2 January 2027, 8:30 am Paris time. Updated three times a day.
+> What HelloBible changes in its users' spiritual lives: 66,617 people active in 30 days, 278,452 downloads, 99.5% positive ratings on guided journeys, 907 testimonies of spiritual help or growth. Data as of Saturday 2 January 2027, 12:30 pm Paris time. Updated three times a day.
 
 Public page: https://impact.hellobible.ai/ (English: https://impact.hellobible.ai/en/, French: https://impact.hellobible.ai/fr/, Dutch: https://impact.hellobible.ai/nl/, German: https://impact.hellobible.ai/de/, Portuguese: https://impact.hellobible.ai/pt/, Spanish: https://impact.hellobible.ai/es/)
 App: [HelloBible website](https://www.hellobible.ai), [App Store](https://apps.apple.com/app/id6502768944), [Google Play](https://play.google.com/store/apps/details?id=com.hellobible.app)
@@ -14,20 +14,20 @@ HelloBible is a Christian app for iPhone and Android that helps people read the 
 Over the 30 days to 1 January 2027, 66,617 people used HelloBible, 19,018 of them four times a week or more (source: Google Analytics and the HelloBible team dashboard). The app has been downloaded 278,452 times since October 2024 (reading of 21 December 2026) and 8.3 million conversations have taken place in it since October 2024.
 
 ### What do HelloBible users say?
-As of 2 January 2027, users have left 12,394 written comments: 8,788 at the end of a guided journey since 30 November 2026 and 3,606 after a Chat conversation since May 2025. 894 report spiritual help or growth (prayer, Bible reading, relationship with God) and 3,560 report well-being felt (peace, comfort, encouragement). 99.5% of ratings left on guided journeys are positive (49,978 thumbs up, 235 down). Over the last 30 days, 82.4% of reviews of Chat conversations are positive.
+As of 2 January 2027, users have left 12,470 written comments: 8,860 at the end of a guided journey since 30 November 2026 and 3,610 after a Chat conversation since May 2025. 907 report spiritual help or growth (prayer, Bible reading, relationship with God) and 3,620 report well-being felt (peace, comfort, encouragement). 99.5% of ratings left on guided journeys are positive (50,541 thumbs up, 236 down). Over the last 30 days, 82.4% of reviews of Chat conversations are positive.
 
 ### What is HelloBible's rating on the app stores?
 HelloBible is rated 4.8 out of 5 on average, from 16,696 ratings on the App Store and Google Play (reading of December 2026).
 
 ### Which guided journeys help most spiritually?
-Taking into account how many comments each journey received, the three journeys that prompt the most reports of spiritual help or growth are, as of 2 January 2027: Lectio Divina (19.8%), Your daily check-in (14.7%), Goal 2027 (12.9%). The percentage is a cautious rate, lowered when a journey has received few comments.
+Taking into account how many comments each journey received, the three journeys that prompt the most reports of spiritual help or growth are, as of 2 January 2027: Lectio Divina (20.1%), Your daily check-in (14.5%), Goal 2027 (13.4%). The percentage is a cautious rate, lowered when a journey has received few comments.
 
 ### How is spiritual impact measured?
 Impact is measured from what users write themselves in the app. Every comment, in every language, is sorted into three levels: simple thanks, well-being felt, spiritual help or growth. The sorting is done by an AI following a fixed grid. These are voluntary comments, not the same people followed over time: they show what the most engaged users experience, not an average of all users.
 
 ## Questions et réponses (français)
 
-Données au samedi 2 janvier 2027 à 8 h 30, heure de Paris.
+Données au samedi 2 janvier 2027 à 12 h 30, heure de Paris.
 
 ### Qu'est-ce que HelloBible ?
 HelloBible est une application chrétienne pour iPhone et Android qui aide à lire la Bible et à prier chaque jour. Elle propose des parcours guidés (verset du jour, prière, lectures du jour, Lectio Divina, calendrier de l'Avent) et un Chat, appuyé sur l'intelligence artificielle, où l'on pose librement ses questions sur la Bible.
@@ -36,13 +36,13 @@ HelloBible est une application chrétienne pour iPhone et Android qui aide à li
 Sur les 30 jours arrêtés au 1er janvier 2027, 66 617 personnes ont utilisé HelloBible, dont 19 018 quatre fois par semaine ou plus (source : Google Analytics et tableau de bord de l'équipe HelloBible). L'application a été téléchargée 278 452 fois depuis octobre 2024 (relevé du 21 décembre 2026) et 8,3 millions de conversations y ont eu lieu depuis octobre 2024.
 
 ### Que disent les utilisateurs de HelloBible ?
-Au 2 janvier 2027, les utilisateurs ont laissé 12 394 commentaires écrits : 8 788 à la fin d'un parcours guidé depuis le 30 novembre 2026 et 3 606 après une conversation dans le Chat depuis mai 2025. 894 disent une aide ou un progrès spirituel (prière, lecture de la Bible, relation à Dieu) et 3 560 un bien-être ressenti (paix, réconfort, encouragement). 99,5 % des avis laissés sur les parcours guidés sont positifs (49 978 pouces levés, 235 baissés). Sur les 30 derniers jours, 82,4 % des avis sur les conversations dans le Chat sont positifs.
+Au 2 janvier 2027, les utilisateurs ont laissé 12 470 commentaires écrits : 8 860 à la fin d'un parcours guidé depuis le 30 novembre 2026 et 3 610 après une conversation dans le Chat depuis mai 2025. 907 disent une aide ou un progrès spirituel (prière, lecture de la Bible, relation à Dieu) et 3 620 un bien-être ressenti (paix, réconfort, encouragement). 99,5 % des avis laissés sur les parcours guidés sont positifs (50 541 pouces levés, 236 baissés). Sur les 30 derniers jours, 82,4 % des avis sur les conversations dans le Chat sont positifs.
 
 ### Quelle est la note de HelloBible sur les stores ?
 HelloBible est noté 4,8 sur 5 en moyenne, sur 16 696 notes laissées sur l'App Store et Google Play (relevé de décembre 2026).
 
 ### Quels parcours guidés aident le plus spirituellement ?
-En tenant compte du nombre de commentaires reçus par chaque parcours, les trois parcours qui suscitent le plus de commentaires d'aide ou de progrès spirituel sont, au 2 janvier 2027 : Lectio Divina (19,8 %), Ton check-in quotidien (14,7 %), Objectif 2027 (12,9 %). Le pourcentage est un taux prudent, revu à la baisse quand un parcours a reçu peu de commentaires.
+En tenant compte du nombre de commentaires reçus par chaque parcours, les trois parcours qui suscitent le plus de commentaires d'aide ou de progrès spirituel sont, au 2 janvier 2027 : Lectio Divina (20,1 %), Ton check-in quotidien (14,5 %), Objectif 2027 (13,4 %). Le pourcentage est un taux prudent, revu à la baisse quand un parcours a reçu peu de commentaires.
 
 ### Comment l'impact spirituel est-il mesuré ?
 L'impact est mesuré à partir de ce que les utilisateurs écrivent eux-mêmes dans l'application. Chaque commentaire, dans toutes les langues, est classé en trois niveaux : simple remerciement, bien-être ressenti, aide ou progrès spirituel. Le classement est fait par une intelligence artificielle selon une grille fixe. Ce sont des commentaires volontaires, pas un suivi des mêmes personnes dans le temps : ils montrent ce que vivent les utilisateurs les plus engagés, pas une moyenne de tous les utilisateurs.
